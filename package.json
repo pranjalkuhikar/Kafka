@@ -1,0 +1,40 @@
+{
+  "name": "kafka-message-queue",
+  "version": "1.0.0",
+  "description": "Production-grade Kafka message queue with two Node.js servers: Producer (API) & Consumer (Worker)",
+  "main": "src/servers/producer-server.js",
+  "scripts": {
+    "producer": "node src/servers/producer-server.js",
+    "consumer": "node src/servers/consumer-server.js",
+    "server:producer": "node src/servers/producer-server.js",
+    "server:consumer": "node src/servers/consumer-server.js",
+    "demo": "node scripts/test-demo.js",
+    "test:demo": "node scripts/test-demo.js",
+    "kafka:up": "docker-compose up -d",
+    "kafka:down": "docker-compose down",
+    "kafka:logs": "docker-compose logs -f kafka",
+    "kafka:ps": "docker-compose ps",
+    "start": "echo '━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━' && echo '  Available commands:' && echo '    npm run producer     → Start Producer Server (:3001)' && echo '    npm run consumer     → Start Consumer Server (:3002)' && echo '    npm run demo         → Run automated test suite' && echo '    npm run kafka:up     → Start Kafka stack (Docker)' && echo '    npm run kafka:down   → Stop Kafka stack' && echo '━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━'"
+  },
+  "keywords": [
+    "kafka",
+    "message-queue",
+    "nodejs",
+    "producer",
+    "consumer",
+    "event-driven",
+    "microservices",
+    "express",
+    "kafkajs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "kafkajs": "^2.2.4"
+  }
+}
