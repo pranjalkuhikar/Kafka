@@ -9,3 +9,7 @@ yarn-error.log*
 .idea/
 *.log
 coverage/
+node_modules/
+.env
+.env.*
+!.env.example
